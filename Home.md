@@ -8,9 +8,8 @@ USER STORIES:
 * I want to be able to select a row and column from a drop down menu to set up my ships easily.
 * (UPDATE VISUALS)
 
-3) As a user of battleship, I would like to be able to be able to play against the computer so that I can play this game alone.
+3) (EDIT) As a user, I would like the AI to be able to fire at my ships randomly.
 * the AI will SHOOT AND PLACE SHIPS RANDOMLY
-(EDIT) As a user, I would like the AI to be able to fire at my ships randomly.
 * (UPDATE VISUALS)
 
 4) As a user, I would like the AI to be able to place their ships randomly.
