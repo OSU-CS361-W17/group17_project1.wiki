@@ -5,7 +5,7 @@ USER STORIES:
 * 
 
 2) As a user of battleship, I would like to be able to set my ships up in a grid so that I can be fired upon by the opponent.
-* 
+* I want to be able to select a row and column from a drop down menu to set up my ships easily.
 
 3) As a user of battleship, I would like to be able to be able to play against the computer so that I can play this game alone.
 * the AI will SHOOT AND PLACE SHIPS RANDOMLY
