@@ -5,6 +5,7 @@ USER STORIES:
 2) As a user of battleship, I would like to be able to set my ships up in a grid so that I can be fired upon by the opponent.
 
 3) As a user of battleship, I would like to be able to be able to play against the computer so that I can play this game alone.
+(SHOOT AND PLACE RANDOMLY)
 
-
+4) As a user I would like some form of visual display to see where my ships are placed.
 
