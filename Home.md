@@ -8,8 +8,9 @@ USER STORIES:
 * I want to be able to select a row and column from a drop down menu to set up my ships easily.
 * (UPDATE VISUALS)
 
-3) (EDIT) As a user, I would like the AI to be able to fire at my ships randomly.
+3) (EDIT) As a user, I would like the AI to be able to fire at my ships.
 * the AI will SHOOT AND PLACE SHIPS RANDOMLY
+* AI will not fire at the same spot twice.
 * (UPDATE VISUALS)
 
 4) As a user, I would like the AI to be able to place their ships randomly.
