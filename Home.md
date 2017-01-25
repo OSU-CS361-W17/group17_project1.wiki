@@ -5,6 +5,10 @@ USER STORIES:
 * The user will not be allowed to fire at the same spot twice.
 * If the user fires at the same spot twice they will be sent an error message.
 
+Tests for user firing:
+* When the user clicks the fire button after choosing a row and column, the corresponding point on the AI board ("Their board") should change color from blue to red (for a hit) or green (for a miss)
+* If the user attempts to fire at a row and column location they have already fired at, they should receive an error message alerting them that they have already fired at that location
+
 2) As a user of battleship, I would like to be able to set my ships up in a grid so that I can be fired upon by the opponent.
 * I want to be able to select a row and column from a drop down menu to set up my ships easily.
 * The user will not be allowed to place the ships in a manner that they overlap
@@ -13,6 +17,10 @@ USER STORIES:
 3) As a user, I would like an AI that will fire at my ships.
 * the AI will fire at ships randomly.
 * The AI will not fire in the same pace twice.
+
+Tests for AI firing:
+* When the AI attempts to fire, the corresponding coordinate location selected by the AI on the player's board should change color from blue to red (to indicate a hit) or green (to indicate a miss)
+* The AI should never attempt to fire at a coordinate location they have already fired at
 
 4) As a user, I would like the AI to be able to place their ships randomly.
 * The AI will place their ships randomly.
