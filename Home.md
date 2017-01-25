@@ -17,8 +17,9 @@ USER STORIES:
 4) As a user, I would like the AI to be able to place their ships randomly.
 * The AI will place their ships randomly.
 * The AI will not place the ships in a manner that they overlap.
+
 TESTS FOR AI PLACEMENT:
 * 5 AI ships are on the AI board 
 * All five ships do not share any points (DO NOT OVERLAP)
-* Ships are visually displayed by colored cells
-* 
+* Ships are visually displayed by red colored cells
+* Maybe count total red cells, see if that equals all ships lengths?
