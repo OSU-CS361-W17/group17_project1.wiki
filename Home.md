@@ -14,6 +14,10 @@ Tests for user firing:
 * The user will not be allowed to place the ships in a manner that they overlap
 * If the user tries to place a ship so that it overlaps the will be sent an error message.
 
+TEST FOR USER PLACEMENT:
+*all ships show up as yellow cells
+
+
 3) As a user, I would like an AI that will fire at my ships.
 * the AI will fire at ships randomly.
 * The AI will not fire in the same pace twice.
