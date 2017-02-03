@@ -31,7 +31,7 @@ Tests for AI firing:
 
 
 # **(Daniel Schroeder)**
-4) As a user, I would like the AI to be able to place their ships randomly.
+4) As a user, I would like the AI to be able to place their ships randomly, so that I have something to fire at.
 * The AI will place their ships randomly.
 * The AI will not place the ships in a manner that they overlap.
 
