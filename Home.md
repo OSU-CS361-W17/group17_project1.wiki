@@ -20,7 +20,7 @@ TEST FOR USER PLACEMENT:
 
 3) As a user, I would like an AI that will fire at my ships.
 * the AI will fire at ships randomly.
-* The AI will not fire in the same pace twice.
+* The AI will not fire in the same place twice.
 
 Tests for AI firing:
 * When the AI attempts to fire, the corresponding coordinate location selected by the AI on the player's board should change color from blue to red (to indicate a hit) or green (to indicate a miss)
