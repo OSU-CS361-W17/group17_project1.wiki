@@ -33,5 +33,5 @@ Tests for AI firing:
 TESTS FOR AI PLACEMENT:
 * 5 AI ships are on the AI board 
 * All five ships do not share any points (DO NOT OVERLAP)
-* Ships are visually displayed by red colored cells
-* Maybe count total red cells, see if that equals all ships lengths?
+* Ships are visually displayed by red colored cells once fired on
+
