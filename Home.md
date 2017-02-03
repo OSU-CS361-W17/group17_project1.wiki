@@ -1,7 +1,7 @@
 USER STORIES:
 
 # **(Samuel Bonner)**
-1) As a user of battleship, I would like to be able to fire at enemy ships so that I can properly play the game, and sink my opponents ship.
+1) As a user of battleship, I would like to be able to fire at enemy ships so that I can properly play the game, and attack the enemy ships.
 * I want to be able to select a row and col to fire at enemy ships.
 * The user will not be allowed to fire at the same spot twice.
 * If the user fires at the same spot twice they will be sent an error message.
