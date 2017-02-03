@@ -13,7 +13,7 @@ Tests for user firing:
 
 # **(Thomas Noelcke)**
 2) As a user of battleship, I would like to be able to set my ships up in a grid so that I can be fired upon by the opponent.
-* I want to be able to select a row and column from a drop down menu to set up my ships easily.
+* I want to be able to select a starts point and orientation from drop down menus to set up my ships easily.
 * The user will not be allowed to place the ships in a manner that they overlap
 * If the user tries to place a ship so that it overlaps the will be sent an error message.
 
