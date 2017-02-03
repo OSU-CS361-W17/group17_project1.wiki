@@ -1,6 +1,6 @@
 USER STORIES:
 
-**(Samuel Bonner)**
+# **(Samuel Bonner)**
 1) As a user of battleship, I would like to be able to fire at enemy ships so that I can properly play the game, and sink my opponents ship.
 * I want to be able to select a row and col to fire at enemy ships.
 * The user will not be allowed to fire at the same spot twice.
@@ -11,7 +11,7 @@ Tests for user firing:
 * If the user attempts to fire at a row and column location they have already fired at, they should receive an error message alerting them that they have already fired at that location
 
 
-**(Thomas Noelcke)**
+# **(Thomas Noelcke)**
 2) As a user of battleship, I would like to be able to set my ships up in a grid so that I can be fired upon by the opponent.
 * I want to be able to select a row and column from a drop down menu to set up my ships easily.
 * The user will not be allowed to place the ships in a manner that they overlap
@@ -20,7 +20,7 @@ Tests for user firing:
 TEST FOR USER PLACEMENT:
 *all ships show up as yellow cells
 
-**(Garrett Haley)**
+# **(Garrett Haley)**
 3) As a user, I would like an AI that will fire at my ships.
 * the AI will fire at ships randomly.
 * The AI will not fire in the same place twice.
@@ -30,7 +30,7 @@ Tests for AI firing:
 * The AI should never attempt to fire at a coordinate location they have already fired at
 
 
-**(Daniel Schroeder)**
+# **(Daniel Schroeder)**
 4) As a user, I would like the AI to be able to place their ships randomly.
 * The AI will place their ships randomly.
 * The AI will not place the ships in a manner that they overlap.
