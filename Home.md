@@ -21,7 +21,7 @@ TEST FOR USER PLACEMENT:
 *all ships show up as yellow cells
 
 # **(Garrett Haley)**
-3) As a user, I would like an AI that will fire at my ships.
+3) As a user, I would like an AI that will fire at my ships, so that there is competition while playing.
 * the AI will fire at ships randomly.
 * The AI will not fire in the same place twice.
 
